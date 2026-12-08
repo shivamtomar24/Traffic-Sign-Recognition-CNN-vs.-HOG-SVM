@@ -1,0 +1,9 @@
+kagglehub
+numpy
+tensorflow
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+opencv-python
+jupyter

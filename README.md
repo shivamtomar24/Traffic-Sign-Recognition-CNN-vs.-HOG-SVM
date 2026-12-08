@@ -197,9 +197,6 @@ Add the final SVM value after running all cells successfully.
 - KaggleHub
 - Jupyter Notebook
 
-## License
-
-This project includes an MIT license template. Replace `YOUR NAME` in `LICENSE` before publishing.
 
 ## Acknowledgments
 
